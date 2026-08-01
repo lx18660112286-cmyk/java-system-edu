@@ -1,0 +1,25 @@
+# === Java / Maven (web-ai-02) ===
+web-ai-02/**/target/
+web-ai-02/**/*.class
+web-ai-02/**/*.jar
+web-ai-02/**/*.war
+
+# === IDE (IntelliJ IDEA) ===
+web-ai-02/.idea/
+*.iml
+
+# === Logs ===
+web-ai-02/logs/
+nginx-1.22.0-web/logs/
+*.log
+
+# === Nginx runtime ===
+nginx-1.22.0-web/temp/
+nginx-1.22.0-web/logs/nginx.pid
+
+# === WorkBuddy ===
+**/.workbuddy/
+
+# === OS files ===
+.DS_Store
+Thumbs.db
