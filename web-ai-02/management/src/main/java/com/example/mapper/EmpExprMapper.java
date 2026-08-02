@@ -10,4 +10,6 @@ public interface EmpExprMapper {
 
     //批量插入工作经历
     void insertBatch(List<EmpExpr> exprList);
+//根据id删除经历
+    void deleteByEmpIds(List<Integer> empIds);
 }

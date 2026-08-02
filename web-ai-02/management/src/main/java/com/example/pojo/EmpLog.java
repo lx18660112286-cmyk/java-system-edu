@@ -13,4 +13,8 @@ public class EmpLog {
     private Integer id;
     private LocalDateTime operateTime;
     private String info;
+    private String className;
+    private String methodName;
+    private Long costTime;
+    private String returnValue;
 }
